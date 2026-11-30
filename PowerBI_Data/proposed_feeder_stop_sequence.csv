@@ -1,0 +1,11 @@
+proposed_route_id,ward_id,stop_sequence,stop_id,stop_name,latitude,longitude,existing_route_count,stop_type
+FEEDER_01,51,1,21868,CSI Hospital,12.98983,77.59938,291,Existing GTFS stop
+FEEDER_01,51,2,38454,Bhagwan Mahaveer Jain Hospital,12.99059,77.59596,1,Existing GTFS stop
+FEEDER_01,51,3,21805,Cantonment Railway Station,12.9937,77.59689,239,Existing GTFS stop
+FEEDER_01,51,4,32206,Cantonment Railway Station,12.99475,77.59711,3,Existing GTFS stop
+FEEDER_01,51,5,22585,Vasantha Nagara,12.99278,77.59503,255,Existing GTFS stop
+FEEDER_02,53,1,24016,Yeshawanthapura Bus Station,13.01771,77.55657,261,Existing GTFS stop
+FEEDER_02,53,2,29383,Malleshwaram 15th Cross(8th Main),13.00718,77.56424,2,Existing GTFS stop
+FEEDER_02,53,3,35424,Malleshwaram 15th Cross(8th Main),13.00715,77.56423,4,Existing GTFS stop
+FEEDER_02,53,4,20988,Malleshwara Circle,12.99782,77.5714,201,Existing GTFS stop
+FEEDER_02,53,5,20971,Link Road,12.99426,77.57388,253,Existing GTFS stop
