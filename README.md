@@ -15,17 +15,6 @@ Python | Pandas | GeoPandas | GTFS | Google Colab | Power BI | DAX
 
 > This project measures **mapped network coverage**, not passenger ridership, demand or service reliability. It uses an **unofficial** GTFS source, and the feeder routes are **conceptual proposals**, not official BMTC plans.
 
-## Key numbers
-
-<!-- Fill these in from your notebook outputs (network_kpi_summary.csv, ward_priority_distribution.csv), then delete this comment. -->
-
-| Metric | Value |
-| --- | --- |
-| Wards analysed | TODO |
-| Mapped bus stops | TODO |
-| Routes | TODO |
-| High-priority wards | TODO |
-| Moderate-priority wards | TODO |
 
 ## Background
 
@@ -115,41 +104,13 @@ These thresholds and weights are **exploratory and project-defined**. They are n
 
 Validation: I checked visuals, relationships and aggregations, verified Top N filters, tested slicers and compared dashboard values with the exported CSV outputs.
 
-## Repository structure
-
-<!-- Adjust the paths below to match your repository exactly. -->
-
-```text
-capstone/
-├── data/
-│   ├── raw/             # original GTFS and ward-boundary files, unchanged
-│   └── processed/       # cleaned datasets
-├── notebooks/
-│   ├── Day26_BMTC_Data_Inspection.ipynb
-│   ├── Day27_BMTC_Network_and_Spatial_Analysis.ipynb
-│   ├── Day28_BMTC_Gap_Assessment.ipynb
-│   └── Day29_BMTC_Feeder_Route_Planning.ipynb
-├── outputs/             # CSV and GeoJSON results (see below)
-├── dashboard/
-│   └── BMTC_Bus_Network_Analytics.pbix
-└── README.md
-```
-
 ### Main output files
 
 | Stage | Files |
 | --- | --- |
 | Network and spatial | `network_kpi_summary.csv`, `route_stop_summary.csv`, `ward_level_bus_coverage.csv`, `ward_bus_coverage.geojson`, `unmatched_bus_stops.csv` |
 | Gap assessment | `complete_ward_gap_assessment.csv`, `high_priority_underserved_ward_candidates.csv`, `moderate_priority_ward_candidates.csv`, `bengaluru_ward_coverage_priority.geojson`, `ward_priority_distribution.csv`, `gap_assessment_methodology.csv` |
-| Feeder routes | `proposed_feeder_routes.csv`, `proposed_feeder_stop_sequence.csv`, `proposed_route_distance_summary.csv`, `proposed_feeder_routes.geojson`, `existing_network_connections.csv`, `selected_feeder_terminal_stops.csv`, `nearby_stop_connectivity_summary.csv` |
-
-## How to run
-
-1. Clone the repository and open the notebooks in Google Colab (or locally with Python 3).
-2. Install the dependencies: `pandas`, `geopandas` and their requirements.
-3. Place the raw GTFS files and the ward-boundary file in `data/raw`.
-4. Run the notebooks in order: inspection, network and spatial analysis, gap assessment, then feeder-route planning.
-5. Open `dashboard/BMTC_Bus_Network_Analytics.pbix` in Power BI Desktop to explore the results.
+| Feeder routes | `proposed_feeder_routes.csv`, `proposed_feeder_stop_sequence.csv`, `proposed_route_distance_summary.csv`, `proposed_feeder_routes.geojson`, `existing_network_connections.csv`, `selected_feeder_terminal_stops.csv`, `nearby_stop_connectivity_summary.csv` 
 
 ## Limitations
 
