@@ -15,20 +15,6 @@ Python | Pandas | GeoPandas | GTFS | Google Colab | Power BI | DAX
 
 > This project measures **mapped network coverage**, not passenger ridership, demand or service reliability. It uses an **unofficial** GTFS source, and the feeder routes are **conceptual proposals**, not official BMTC plans.
 
-## Dashboard preview
-
-<!-- Replace each image path below with your own screenshot exported from Power BI (for example into a docs/images folder). -->
-
-| Executive Overview | Ward Coverage Analysis |
-| --- | --- |
-| ![Executive Overview](docs/images/01_executive_overview.png) | ![Ward Coverage Analysis](docs/images/02_ward_coverage.png) |
-
-| Underserved Ward Analysis | Feeder Route Proposals |
-| --- | --- |
-| ![Underserved Ward Analysis](docs/images/03_underserved_wards.png) | ![Feeder Route Proposals](docs/images/04_feeder_routes.png) |
-
-![Findings and Recommendations](docs/images/05_findings.png)
-
 ## Key numbers
 
 <!-- Fill these in from your notebook outputs (network_kpi_summary.csv, ward_priority_distribution.csv), then delete this comment. -->
